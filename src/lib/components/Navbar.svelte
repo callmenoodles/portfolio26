@@ -22,7 +22,7 @@
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    padding: 2rem;
+    padding: 2rem 0;
   }
 
   .nav-logo {
@@ -41,7 +41,7 @@
     font-size: 1.1rem;
     font-weight: 600;
     padding: 8px 0;
-    transition: color 250ms ease;
+    transition: color var(--transition-duration) ease;
   }
 
   .nav-links a:hover {

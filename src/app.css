@@ -4,10 +4,13 @@
   --bg-color: #000000;
   --primary-color: #ffbb00;
   --text-color: #fefefe;
+  --dim-text-color: #808080;
+  --transition-duration: 250ms;
 }
 
 body {
   background-color: var(--bg-color);
+  color: var(--text-color);
   margin: 0;
   font-family: 'Nunito', sans-serif;
 }
