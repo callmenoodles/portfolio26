@@ -1,6 +1,5 @@
 <script lang="ts">
   import logo from '$lib/assets/logo.png';
-  import { setLocale } from '$lib/paraglide/runtime';
   import { m } from '$lib/paraglide/messages.js';
 </script>
 
