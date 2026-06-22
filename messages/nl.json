@@ -1,3 +1,8 @@
 {
-	"$schema": "https://inlang.com/schema/inlang-message-format"
+  "$schema": "https://inlang.com/schema/inlang-message-format",
+  "biography": "Biografie",
+  "projects": "Projecten",
+  "services": "Diensten",
+  "blog": "Blog",
+  "contact": "Contact"
 }
