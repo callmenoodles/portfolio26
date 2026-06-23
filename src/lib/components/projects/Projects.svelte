@@ -79,7 +79,7 @@
   }
 
   .btn-projects-more:hover {
-    border: 1px solid var(--text-color);
+    border: 1px solid var(--dim-text-color);
   }
 
   .btn-projects-more-text:hover {
