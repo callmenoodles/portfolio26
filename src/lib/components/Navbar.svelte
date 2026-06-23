@@ -12,7 +12,7 @@
       <a on:click={() => animateScroll.scrollTo({ element: '#services' })}>{m.services()}</a>
       <a on:click={() => animateScroll.scrollTo({ element: '#projects' })}>{m.projects()}</a>
       <a href="#">{m.blog()}</a>
-      <a href="#">{m.contact()}</a>
+      <a href="#footer">{m.contact()}</a>
     </div>
   </div>
 </nav>
@@ -28,51 +28,5 @@
 
   .nav-logo {
     max-width: 2.3rem;
-  }
-
-  .nav-links {
-    display: inline-block;
-    margin: 0 -1em;
-  }
-
-  .nav-links:hover a {
-    color: var(--dim-text-color);
-  }
-
-  .nav-links a {
-    position: relative;
-    text-transform: uppercase;
-    text-decoration: none;
-    color: var(--text-color);
-    font-size: 1.1rem;
-    font-weight: 600;
-    padding: 1em 0.8em;
-    transition: color var(--transition-duration) ease;
-  }
-
-  .nav-links a:hover {
-    color: var(--text-color);
-  }
-
-  .nav-links a::after {
-    content: '';
-    width: 50%;
-    height: 1px;
-    position: absolute;
-    bottom: 0.7em;
-    left: 0;
-    opacity: 0;
-    transition: opacity var(--transition-duration) ease;
-  }
-
-  .nav-links a:hover::after {
-    content: '';
-    width: 100%;
-    height: 1px;
-    background: linear-gradient(to right, transparent 10%, var(--primary-color), transparent 90%);
-    position: absolute;
-    bottom: 0.7em;
-    left: 0;
-    opacity: 100%;
   }
 </style>

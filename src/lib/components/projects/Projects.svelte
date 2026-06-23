@@ -26,7 +26,7 @@
   .container {
     display: flex;
     justify-content: center;
-    margin-bottom: 50vh;
+    margin-bottom: var(--section-gap);
   }
 
   .projects-inner {
