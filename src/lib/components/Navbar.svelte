@@ -30,21 +30,36 @@
   }
 
   .nav-links {
-    display: flex;
-    gap: 2rem;
+    display: inline-block;
+    margin: 0 -1em;
+  }
+
+  .nav-links:hover a {
+    color: var(--dim-text-color);
   }
 
   .nav-links a {
+    position: relative;
     text-transform: uppercase;
     text-decoration: none;
     color: var(--text-color);
     font-size: 1.1rem;
     font-weight: 600;
-    padding: 8px 0;
+    padding: 1em 0.8em;
     transition: color var(--transition-duration) ease;
   }
 
   .nav-links a:hover {
-    color: var(--primary-color);
+    color: var(--text-color);
+  }
+
+  .nav-links a:hover::after {
+    content: '';
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent 10%, var(--primary-color), transparent 90%);
+    position: absolute;
+    bottom: 0.7em;
+    left: 0;
   }
 </style>
