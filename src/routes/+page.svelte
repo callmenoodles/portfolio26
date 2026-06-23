@@ -1,15 +1,28 @@
-<script>
+<script lang="ts">
+  import Biography from '$lib/components/Biography.svelte';
   import Hero from '$lib/components/Hero.svelte';
   import Navbar from '$lib/components/Navbar.svelte';
   import ChevronIcon from '@iconify-svelte/ion/chevron-down';
+
+  let scrollY: number;
+  let scrollIndicator: HTMLElement;
+
+  function hideScrollIndicator() {
+    scrollIndicator.style.opacity = '0';
+  }
 </script>
 
-<div class="page">
+<svelte:window on:scroll={hideScrollIndicator} bind:scrollY />
+
+<div class="page main-page">
   <Navbar />
   <Hero />
-  <button class="btn-scroll">
+  <button class="btn-scroll" bind:this={scrollIndicator}>
     <ChevronIcon height="2em" />
   </button>
+</div>
+<div class="page">
+  <Biography />
 </div>
 
 <style>
@@ -17,6 +30,9 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+  }
+
+  .main-page {
     min-height: 100vh;
   }
 

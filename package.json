@@ -38,6 +38,7 @@
   },
   "dependencies": {
     "@iconify-svelte/ion": "^1.0.3",
+    "svelte-scrollto-element": "^3.1.0",
     "typed.js": "^3.0.0"
   }
 }

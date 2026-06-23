@@ -1,13 +1,14 @@
 <script lang="ts">
   import logo from '$lib/assets/logo.png';
   import { m } from '$lib/paraglide/messages.js';
+  import { animateScroll } from 'svelte-scrollto-element';
 </script>
 
 <nav class="container">
   <div class="nav-inner">
     <img class="nav-logo" src={logo} alt="Noodles Services Logo" />
     <div class="nav-links">
-      <a href="#">{m.biography()}</a>
+      <a on:click={() => animateScroll.scrollTo({ element: '#biography' })}>{m.biography()}</a>
       <a href="#">{m.projects()}</a>
       <a href="#">{m.services()}</a>
       <a href="#">{m.blog()}</a>
