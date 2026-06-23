@@ -2,6 +2,7 @@
   import Biography from '$lib/components/Biography.svelte';
   import Hero from '$lib/components/Hero.svelte';
   import Navbar from '$lib/components/Navbar.svelte';
+  import Services from '$lib/components/Services.svelte';
   import ChevronIcon from '@iconify-svelte/ion/chevron-down';
 
   let scrollY: number;
@@ -23,6 +24,7 @@
 </div>
 <div class="page">
   <Biography />
+  <Services />
 </div>
 
 <style>

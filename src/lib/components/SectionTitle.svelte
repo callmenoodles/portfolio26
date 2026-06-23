@@ -11,7 +11,7 @@
     display: flex;
     justify-content: center;
   }
-  
+
   .section-title {
     position: relative;
     font-size: 1.7rem;

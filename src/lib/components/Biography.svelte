@@ -1,11 +1,12 @@
 <script lang="ts">
   import SectionTitle from './SectionTitle.svelte';
   import logo from '$lib/assets/logo.png';
+  import { m } from '$lib/paraglide/messages';
 </script>
 
 <section class="container" id="biography">
   <div class="biography-inner">
-    <SectionTitle title="Biography" />
+    <SectionTitle title={m.biography()} />
     <div class="bio-cards">
       <div class="bio-card bio-card-description">
         <img class="logo" src={logo} alt="Noodles Services Logo" />
@@ -38,7 +39,7 @@
   .container {
     display: flex;
     justify-content: center;
-    margin-bottom: 50vh;
+    margin-bottom: 20vh;
   }
 
   .biography-inner {
