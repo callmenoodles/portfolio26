@@ -80,15 +80,4 @@
   .hero-links a:hover {
     color: var(--primary-color);
   }
-
-  .light {
-    position: relative;
-    inset: 0;
-    z-index: 1;
-    background: radial-gradient(
-      512px circle at 500px 500px,
-      rgba(200, 200, 200, 0.2),
-      transparent 50%
-    );
-  }
 </style>
