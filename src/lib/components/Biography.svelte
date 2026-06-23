@@ -39,7 +39,7 @@
   .container {
     display: flex;
     justify-content: center;
-    margin-bottom: 20vh;
+    margin-bottom: var(--section-gap);
   }
 
   .biography-inner {

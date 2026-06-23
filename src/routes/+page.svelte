@@ -2,8 +2,12 @@
   import Biography from '$lib/components/Biography.svelte';
   import Hero from '$lib/components/Hero.svelte';
   import Navbar from '$lib/components/Navbar.svelte';
+  import Projects from '$lib/components/projects/Projects.svelte';
   import Services from '$lib/components/Services.svelte';
   import ChevronIcon from '@iconify-svelte/ion/chevron-down';
+
+  let { data } = $props();
+  console.log(data);
 
   let scrollY: number;
   let scrollIndicator: HTMLElement;
@@ -25,6 +29,7 @@
 <div class="page">
   <Biography />
   <Services />
+  <Projects projects={data.projects} />
 </div>
 
 <style>

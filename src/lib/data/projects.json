@@ -1,0 +1,38 @@
+[
+  {
+    "title": "IndivUniek",
+    "description": "Redesigned website for a psychologist/sexologist.",
+    "url": "https://indivuniek.nl",
+    "tag": "WordPress"
+  },
+  {
+    "title": "Minite",
+    "description": "Freelance platform tailored to students.",
+    "url": "https://app.minite.works",
+    "tag": "Next.js"
+  },
+  {
+    "title": "Werkloopt",
+    "description": "Consultancy website te help people feel healthy using therapy.",
+    "url": "https://werkloopt.nl",
+    "tag": "SvelteKit"
+  },
+  {
+    "title": "Noodles Translation",
+    "description": "Quick and accurate English and native Dutch translation and copywriting.",
+    "url": "https://translation.noodles.services",
+    "tag": "Next.js"
+  },
+  {
+    "title": "Mag Ik Dit Delen?",
+    "description": "Tool for quickly determining whether data sharing is GDPR compliant.",
+    "url": "https://magikditdelen.nl",
+    "tag": "React"
+  },
+  {
+    "title": "Cadens",
+    "description": "I worked on an educational tool for dentistry students.",
+    "url": "https://acta.nl",
+    "tag": "Next.js"
+  }
+]
