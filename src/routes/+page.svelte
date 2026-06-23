@@ -7,7 +7,9 @@
 <div class="page">
   <Navbar />
   <Hero />
-  <ChevronIcon class="btn-scroll" color="var(--dim-text-color)" height="2em" />
+  <button class="btn-scroll">
+    <ChevronIcon height="2em" />
+  </button>
 </div>
 
 <style>
@@ -18,7 +20,16 @@
     min-height: 100vh;
   }
 
+  .btn-scroll {
+    background: none;
+    color: #303030;
+    cursor: pointer;
+  	border: none;
+  	padding: 1em;
+    transition: color var(--transition-duration) ease;
+  }
+
   .btn-scroll:hover {
-    color: var(--text-color);
+    color: var(--dim-text-color);
   }
 </style>
