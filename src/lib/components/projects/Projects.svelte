@@ -2,6 +2,7 @@
   import SectionTitle from '$lib/components/SectionTitle.svelte';
   import ProjectCard from '$lib/components/projects/ProjectCard.svelte';
   import { m } from '$lib/paraglide/messages';
+  import ExternalLinkIcon from '@iconify-svelte/tabler/external-link';
 
   let { projects } = $props();
 </script>
@@ -19,6 +20,11 @@
         />
       {/each}
     </div>
+    <a href="https://github.com/callmenoodles" class="btn-projects-more"
+      ><span class="btn-projects-more-text">View more on GitHub</span><span
+        class="btn-projects-more-icon"><ExternalLinkIcon height="1em" /></span
+      ></a
+    >
   </div>
 </section>
 
@@ -55,5 +61,34 @@
     height: 50rem;
     background: radial-gradient(circle at center, rgba(160, 160, 160, 0.1), transparent 70%);
     z-index: -1;
+  }
+
+  .btn-projects-more {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 1em;
+    border-radius: 32px;
+    border: 1px solid #303030;
+    padding: 0.35em 2rem;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4em;
+    transition: border var(--transition-duration) ease;
+  }
+
+  .btn-projects-more:hover {
+    border: 1px solid var(--text-color);
+  }
+
+  .btn-projects-more-text:hover {
+    color: var(--text-color);
+  }
+
+  .btn-projects-more-icon {
+    display: flex;
+    align-items: center;
+    color: var(--primary-color);
   }
 </style>
