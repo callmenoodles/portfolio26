@@ -53,6 +53,17 @@
     color: var(--text-color);
   }
 
+  .nav-links a::after {
+    content: '';
+    width: 50%;
+    height: 1px;
+    position: absolute;
+    bottom: 0.7em;
+    left: 0;
+    opacity: 0;
+    transition: opacity var(--transition-duration) ease;
+  }
+
   .nav-links a:hover::after {
     content: '';
     width: 100%;
@@ -61,5 +72,6 @@
     position: absolute;
     bottom: 0.7em;
     left: 0;
+    opacity: 100%;
   }
 </style>

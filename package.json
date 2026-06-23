@@ -37,6 +37,7 @@
     "vite": "^8.0.16"
   },
   "dependencies": {
-    "@iconify-svelte/ion": "^1.0.3"
+    "@iconify-svelte/ion": "^1.0.3",
+    "typed.js": "^3.0.0"
   }
 }

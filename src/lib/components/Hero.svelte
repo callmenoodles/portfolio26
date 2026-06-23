@@ -2,12 +2,47 @@
   import LogoLinkedIn from '@iconify-svelte/ion/logo-linkedin';
   import LogoGitHub from '@iconify-svelte/ion/logo-github';
   import { m } from '$lib/paraglide/messages';
+  import Typed from 'typed.js';
+  import { onDestroy, onMount } from 'svelte';
+
+  let titleElement: HTMLElement;
+  let typed: Typed | null = null;
+  let titles = [m.software(), m.websites(), m.games()];
+  let heroTitleInitialElement: HTMLElement;
+
+  onMount(() => {
+    typed = new Typed(titleElement, {
+      strings: titles,
+      loop: true,
+      typeSpeed: 50,
+      backSpeed: 40,
+      showCursor: false,
+      backDelay: 900,
+      onStringTyped: (i) => {
+        if (i === 0) {
+          heroTitleInitialElement.style.display = 'none';
+          titleElement.style.display = 'flex';
+        }
+      }
+    });
+  });
+
+  onDestroy(() => {
+    typed?.destroy();
+  });
 </script>
 
 <main class="container">
   <div class="hero-inner">
     <p class="hero-subtitle">{m.subtitle()}</p>
-    <h1 class="hero-title">{m.software()}</h1>
+    <h1
+      class="hero-title hero-title-initial"
+      bind:this={heroTitleInitialElement}
+      style="display: flex"
+    >
+      {titles[0]}
+    </h1>
+    <h1 class="hero-title" bind:this={titleElement} style="display: none"></h1>
     <p class="hero-description">{m.description()}</p>
     <div class="hero-links">
       <a href="https://linkedin.com" aria-label="LinkedIn" rel="noreferrer">
@@ -42,7 +77,7 @@
     transform: translate(-50%, -50%);
     width: 50rem;
     height: 50rem;
-    background: radial-gradient(circle at center, rgba(150, 150, 150, 0.15), transparent 70%);
+    background: radial-gradient(circle at center, rgba(160, 160, 160, 0.15), transparent 70%);
     z-index: -1;
   }
 
@@ -58,6 +93,12 @@
     text-transform: uppercase;
     font-size: 5rem;
     margin: 0;
+    text-wrap: nowrap;
+
+    /* Prevent Typed JS from resizing parent container */
+    min-height: 1.4em;
+    position: relative;
+    top: 0.2rem;
   }
 
   .hero-description {

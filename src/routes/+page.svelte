@@ -24,8 +24,8 @@
     background: none;
     color: #303030;
     cursor: pointer;
-  	border: none;
-  	padding: 1em;
+    border: none;
+    padding: 1em;
     transition: color var(--transition-duration) ease;
   }
 
