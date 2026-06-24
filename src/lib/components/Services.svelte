@@ -60,7 +60,7 @@
     transform: translate(-50%, -50%);
     width: 60rem;
     height: 60rem;
-    background: radial-gradient(circle at center, rgba(160, 160, 160, 0.15), transparent 70%);
+    background: radial-gradient(circle at center, rgba(200, 200, 200, 0.11), transparent 70%);
     z-index: -1;
   }
 
@@ -68,7 +68,6 @@
     display: flex;
     flex-direction: row;
     gap: 2rem;
-    background-color: rgba(0, 0, 0, 0.2);
   }
 
   .services-card {
@@ -76,6 +75,7 @@
     border-radius: 8px;
     padding: 1.5rem;
     height: 20rem;
+    background-color: rgba(0, 0, 0, 0.2);
   }
 
   .services-card:nth-child(2) {

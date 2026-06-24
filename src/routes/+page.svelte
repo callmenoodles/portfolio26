@@ -8,7 +8,7 @@
   import ChevronIcon from '@iconify-svelte/ion/chevron-down';
 
   let { data } = $props();
-  let scrollY: number;
+  let scrollY = $state(0);
   let scrollIndicator: HTMLElement;
 
   function hideScrollIndicator() {

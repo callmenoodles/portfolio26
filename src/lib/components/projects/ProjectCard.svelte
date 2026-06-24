@@ -26,6 +26,7 @@
     min-height: 10rem;
     min-width: 16rem;
     transition: border-image var(--transition-duration) ease;
+    background-color: var(--bg-color-card);
   }
 
   .project-card:hover {

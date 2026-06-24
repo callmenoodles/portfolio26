@@ -59,7 +59,7 @@
     transform: translate(-50%, -50%);
     width: 50rem;
     height: 50rem;
-    background: radial-gradient(circle at center, rgba(160, 160, 160, 0.1), transparent 70%);
+    background: radial-gradient(circle at center, rgba(200, 200, 200, 0.1), transparent 70%);
     z-index: -1;
   }
 
@@ -90,5 +90,6 @@
     display: flex;
     align-items: center;
     color: var(--primary-color);
+    background-color: var(--bg-color-card);
   }
 </style>

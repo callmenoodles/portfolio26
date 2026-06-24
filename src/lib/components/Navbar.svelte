@@ -12,7 +12,7 @@
       <a on:click={() => animateScroll.scrollTo({ element: '#services' })}>{m.services()}</a>
       <a on:click={() => animateScroll.scrollTo({ element: '#projects' })}>{m.projects()}</a>
       <a href="#">{m.blog()}</a>
-      <a href="#footer">{m.contact()}</a>
+      <a on:click={() => animateScroll.scrollTo({ element: '#footer' })}>{m.contact()}</a>
     </div>
   </div>
 </nav>

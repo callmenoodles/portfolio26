@@ -29,6 +29,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    overflow: hidden;
   }
 
   .btn-footer-cta {
@@ -55,18 +56,18 @@
   }
 
   .nav-links {
-    margin: 3rem 0;
+    margin: 3.6rem 0;
   }
 
   .footer-inner::before {
     content: '';
     position: absolute;
-    top: 30%;
+    top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
     width: 50rem;
     height: 10rem;
-    background: radial-gradient(circle at center, rgba(160, 160, 160, 0.1), transparent 70%);
+    background: radial-gradient(circle at center, rgba(150, 150, 150, 0.1), transparent 70%);
     z-index: -1;
   }
 
