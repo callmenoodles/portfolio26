@@ -3,7 +3,7 @@
 </script>
 
 <svelte:head>
-  <title>{page.status} {page.error?.message} - Noodles Services</title>
+  <title>{page.status} ({page.error?.message}) - Noodles Services</title>
 </svelte:head>
 
 <div class="error-page">
