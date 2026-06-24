@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import logo from '$lib/assets/logo.png';
   import { m } from '$lib/paraglide/messages.js';
   import { animateScroll } from 'svelte-scrollto-element';
@@ -11,7 +12,7 @@
       <a on:click={() => animateScroll.scrollTo({ element: '#biography' })}>{m.biography()}</a>
       <a on:click={() => animateScroll.scrollTo({ element: '#services' })}>{m.services()}</a>
       <a on:click={() => animateScroll.scrollTo({ element: '#projects' })}>{m.projects()}</a>
-      <a href="#">{m.blog()}</a>
+      <a href={resolve('/blog')}>{m.blog()}</a>
       <a on:click={() => animateScroll.scrollTo({ element: '#footer' })}>{m.contact()}</a>
     </div>
   </div>
