@@ -1,16 +1,24 @@
 <script lang="ts">
-  let { date, title, description } = $props();
+  import { resolve } from '$app/paths';
+
+  let { slug, date, title, description } = $props();
 </script>
 
 <div class="post-preview-container">
   <p class="post-preview-date">{date}</p>
-  <div class="post-preview">
-    <h1 class="post-preview-title">{title}</h1>
-    <p class="post-preview-description">{description}</p>
-  </div>
+  <a href={resolve(`/blog/${slug}`)}>
+    <div class="post-preview">
+      <h1 class="post-preview-title">{title}</h1>
+      <p class="post-preview-description">{description}</p>
+    </div>
+  </a>
 </div>
 
 <style>
+  a {
+    text-decoration: none;
+  }
+
   .post-preview-container {
     position: relative;
   }
@@ -44,6 +52,7 @@
   .post-preview-title {
     margin: 0;
     font-size: 1.3em;
+    color: var(--text-color);
   }
 
   .post-preview-description {
