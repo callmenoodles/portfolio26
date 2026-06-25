@@ -10,7 +10,7 @@
     <div class="bio-cards">
       <div class="bio-card bio-card-description">
         <img class="logo" src={logo} alt="Noodles Services Logo" />
-        <h3 class="bio-card-title">About Me</h3>
+        <h3 class="bio-card-title">{m.about_me()}</h3>
         <p class="bio-card-text">
           Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, commodi ipsum? Illum,
           tenetur facilis atque ex accusamus eaque accusantium illo eius eveniet deleniti quo quae
@@ -23,11 +23,11 @@
       </div>
       <div class="bio-cards-right">
         <div class="bio-card bio-card-blog">
-          <h3 class="bio-card-title">Blog</h3>
+          <h3 class="bio-card-title">{m.blog()}</h3>
           <p class="bio-card-text">This is a blog title</p>
         </div>
         <div class="bio-card bio-card-education">
-          <h3 class="bio-card-title">Education</h3>
+          <h3 class="bio-card-title">{m.education()}</h3>
           <p class="bio-card-text">This is my education</p>
         </div>
       </div>
