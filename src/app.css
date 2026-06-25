@@ -10,6 +10,11 @@
   --section-gap: 25vh;
 }
 
+::selection {
+  background-color: var(--primary-color);
+  color: var(--bg-color);
+}
+
 body {
   background-color: var(--bg-color);
   background-image: radial-gradient(#101010 1px, transparent 2px);
