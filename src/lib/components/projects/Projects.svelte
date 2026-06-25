@@ -32,7 +32,7 @@
   .container {
     display: flex;
     justify-content: center;
-    margin-bottom: var(--section-gap);
+    padding-bottom: var(--section-gap);
   }
 
   .projects-inner {

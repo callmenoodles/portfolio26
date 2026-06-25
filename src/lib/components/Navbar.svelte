@@ -2,18 +2,18 @@
   import { resolve } from '$app/paths';
   import logo from '$lib/assets/logo.png';
   import { m } from '$lib/paraglide/messages.js';
-  import { animateScroll } from 'svelte-scrollto-element';
+  import { smoothScrollTo } from '$lib/helpers';
 </script>
 
 <nav class="container">
   <div class="nav-inner">
     <img class="nav-logo" src={logo} alt="Noodles Services Logo" />
     <div class="nav-links">
-      <a on:click={() => animateScroll.scrollTo({ element: '#biography' })}>{m.biography()}</a>
-      <a on:click={() => animateScroll.scrollTo({ element: '#services' })}>{m.services()}</a>
-      <a on:click={() => animateScroll.scrollTo({ element: '#projects' })}>{m.projects()}</a>
+      <button onclick={() => smoothScrollTo('#biography')}>{m.biography()}</button>
+      <button onclick={() => smoothScrollTo('#services')}>{m.services()}</button>
+      <button onclick={() => smoothScrollTo('#projects')}>{m.projects()}</button>
       <a href={resolve('/blog')}>{m.blog()}</a>
-      <a on:click={() => animateScroll.scrollTo({ element: '#footer' })}>{m.contact()}</a>
+      <button onclick={() => smoothScrollTo('#footer')}>{m.contact()}</button>
     </div>
   </div>
 </nav>

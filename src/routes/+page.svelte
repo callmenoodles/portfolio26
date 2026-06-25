@@ -6,7 +6,7 @@
   import Projects from '$lib/components/projects/Projects.svelte';
   import Services from '$lib/components/Services.svelte';
   import ChevronIcon from '@iconify-svelte/ion/chevron-down';
-  import { animateScroll } from 'svelte-scrollto-element';
+  import { smoothScrollTo } from '$lib/helpers';
 
   let { data } = $props();
   let scrollY = $state(0);
@@ -23,7 +23,7 @@
   <Navbar />
   <Hero />
   <button
-    onclick={() => animateScroll.scrollTo({ element: '#biography' })}
+    onclick={() => smoothScrollTo('#biography')}
     class="btn-scroll"
     bind:this={scrollIndicator}
   >

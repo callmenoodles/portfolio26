@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { animateScroll } from 'svelte-scrollto-element';
   import { m } from '$lib/paraglide/messages';
   import { resolve } from '$app/paths';
+  import { smoothScrollTo } from '$lib/helpers';
 
   let { details } = $props();
 </script>
@@ -10,9 +10,9 @@
   <div class="footer-inner">
     <a href={`mailto:${details.email}`} class="btn-footer-cta">Get in touch</a>
     <div class="nav-links">
-      <a on:click={() => animateScroll.scrollTo({ element: '#biography' })}>{m.biography()}</a>
-      <a on:click={() => animateScroll.scrollTo({ element: '#services' })}>{m.services()}</a>
-      <a on:click={() => animateScroll.scrollTo({ element: '#projects' })}>{m.projects()}</a>
+      <button onclick={() => smoothScrollTo('#biography')}>{m.biography()}</button>
+      <button onclick={() => smoothScrollTo('#services')}>{m.services()}</button>
+      <button onclick={() => smoothScrollTo('#projects')}>{m.projects()}</button>
       <a href={resolve('/blog')}>{m.blog()}</a>
     </div>
     <ul class="footer-notes">

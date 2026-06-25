@@ -10,6 +10,7 @@
   .section-title-container {
     display: flex;
     justify-content: center;
+    padding-top: 5rem;
   }
 
   .section-title {

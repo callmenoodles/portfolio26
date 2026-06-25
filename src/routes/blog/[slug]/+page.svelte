@@ -42,13 +42,4 @@
     color: var(--primary-color);
     margin: 0.5em 0;
   }
-
-  .post-title {
-    margin: 0;
-  }
-
-  .post-content {
-    color: var(--text-color);
-    font-size: 1.1em;
-  }
 </style>

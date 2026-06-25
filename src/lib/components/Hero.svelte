@@ -42,6 +42,7 @@
     >
       {titles[0]}
     </h1>
+    <!-- svelte-ignore a11y_missing_content -->
     <h1 class="hero-title" bind:this={titleElement} style="display: none"></h1>
     <p class="hero-description">{m.description()}</p>
     <div class="hero-links">
