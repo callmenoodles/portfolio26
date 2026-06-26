@@ -25,6 +25,10 @@
 </footer>
 
 <style>
+  .container {
+    width: 100%;
+  }
+
   .footer-inner {
     position: relative;
     display: flex;
