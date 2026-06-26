@@ -21,7 +21,7 @@
       {/each}
     </div>
     <a href="https://github.com/callmenoodles" class="btn-projects-more"
-      ><span class="btn-projects-more-text">View more on GitHub</span><span
+      ><span class="btn-projects-more-text">{m.view_github()}</span><span
         class="btn-projects-more-icon"><ExternalLinkIcon height="1em" /></span
       ></a
     >
@@ -41,14 +41,22 @@
     flex-direction: column;
     align-items: center;
     gap: 1.5rem;
-    max-width: 896px;
   }
 
   .project-container {
+    min-width: 0;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-auto-rows: 1fr;
-    gap: 1rem;
+    grid-gap: 1rem;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+    @media (max-width: 1024px) {
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 640px) {
+      grid-template-columns: 1fr;
+    }
   }
 
   .projects-inner::before {

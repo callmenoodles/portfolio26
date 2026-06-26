@@ -8,7 +8,7 @@
   <div class="biography-inner">
     <SectionTitle title={m.biography()} />
     <div class="bio-cards">
-      <div class="bio-card bio-card-description">
+      <div class="bio-card bio-card-description" style="grid-area: a;">
         <img class="logo" src={logo} alt="Noodles Services Logo" />
         <h3 class="bio-card-title">{m.about_me()}</h3>
         <p class="bio-card-text">
@@ -21,15 +21,13 @@
           reprehenderit harum delectus?
         </p>
       </div>
-      <div class="bio-cards-right">
-        <div class="bio-card bio-card-blog">
-          <h3 class="bio-card-title">{m.blog()}</h3>
-          <p class="bio-card-text">This is a blog title</p>
-        </div>
-        <div class="bio-card bio-card-education">
-          <h3 class="bio-card-title">{m.education()}</h3>
-          <p class="bio-card-text">This is my education</p>
-        </div>
+      <div class="bio-card bio-card-blog" style="grid-area: b;">
+        <h3 class="bio-card-title">{m.blog()}</h3>
+        <p class="bio-card-text">This is a blog title</p>
+      </div>
+      <div class="bio-card bio-card-education" style="grid-area: e;">
+        <h3 class="bio-card-title">{m.education()}</h3>
+        <p class="bio-card-text">This is my education</p>
       </div>
     </div>
   </div>
@@ -40,16 +38,15 @@
     display: flex;
     justify-content: center;
     padding-bottom: var(--section-gap);
+    width: 100%;
   }
 
   .biography-inner {
     position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    width: 80%;
+    align-items: center;
     gap: 1.5rem;
-    max-width: 896px;
   }
 
   .biography-inner::before {
@@ -65,35 +62,32 @@
   }
 
   .bio-cards {
-    display: flex;
-    flex-direction: row;
-    gap: 1rem;
     background-color: rgba(0, 0, 0, 0.2);
+    display: grid;
+    gap: 1rem;
+    grid-template-areas:
+      'a b'
+      'a e';
+    grid-template-columns: 36rem 18rem;
+    grid-template-rows: 1fr 2fr;
+
+    @media (max-width: 1024px) {
+      grid-template-areas: 'a' 'b' 'e';
+      grid-template-columns: 36rem;
+      grid-template-rows: 4fr 2fr 2fr;
+    }
+
+    @media (max-width: 640px) {
+      display: flex;
+      flex-direction: column;
+      width: 90%;
+    }
   }
 
   .bio-card {
     border: 1px solid #101010;
     border-radius: 8px;
     padding: 1.5rem;
-  }
-
-  .bio-card-description {
-    flex: 3;
-  }
-
-  .bio-cards-right {
-    flex: 2;
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-  }
-
-  .bio-card-blog {
-    flex: 3;
-  }
-
-  .bio-card-education {
-    flex: 2;
   }
 
   .logo {

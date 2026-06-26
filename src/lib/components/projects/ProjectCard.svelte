@@ -23,8 +23,8 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    min-height: 10rem;
-    min-width: 16rem;
+    width: 15rem;
+    height: 10rem;
     transition: border-image var(--transition-duration) ease;
     background-color: var(--bg-color-card);
   }
@@ -38,6 +38,7 @@
     margin: 0;
     font-size: 1.3em;
     color: var(--text-color);
+    text-align: center;
   }
 
   .project-description {

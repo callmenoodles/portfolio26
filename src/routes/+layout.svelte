@@ -12,7 +12,7 @@
 <svelte:head>
   <link rel="icon" href={favicon} />
   <title>Udon Software</title>
-  <meta name="description" content="Udon Software" />
+  <meta name="description" content="Noodles Services" />
 </svelte:head>
 
 {@render children()}

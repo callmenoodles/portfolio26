@@ -21,13 +21,17 @@
 
   .post-preview-container {
     position: relative;
+    width: 608px;
+
+    @media (max-width: 640px) {
+      width: 90%;
+    }
   }
 
   .post-preview {
     padding: 1.5em;
     border: 1px dashed #252525;
     border-radius: 8px;
-    width: 640px;
     box-sizing: border-box;
     background: var(--bg-color-card);
     transition: border var(--transition-duration) ease;

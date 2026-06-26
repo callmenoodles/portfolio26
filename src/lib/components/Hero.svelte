@@ -64,6 +64,12 @@
     padding-bottom: 104px;
   }
 
+  .container {
+    @media (max-width: 640px) {
+      width: 80%;
+    }
+  }
+
   .hero-inner {
     max-width: 512px;
     overflow: visible;
@@ -100,6 +106,14 @@
     min-height: 1.4em;
     position: relative;
     top: 0.2rem;
+
+    @media (max-width: 640px) {
+      font-size: 2.5em;
+    }
+
+    @media (max-width: 768px) {
+      font-size: 3em;
+    }
   }
 
   .hero-description {

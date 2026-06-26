@@ -8,7 +8,7 @@
 
 <footer class="container" id="footer">
   <div class="footer-inner">
-    <a href={`mailto:${details.email}`} class="btn-footer-cta">Get in touch</a>
+    <a href={`mailto:${details.email}`} class="btn-footer-cta">{m.cta()}</a>
     <div class="nav-links">
       <button onclick={() => smoothScrollTo('#biography')}>{m.biography()}</button>
       <button onclick={() => smoothScrollTo('#services')}>{m.services()}</button>
@@ -58,6 +58,12 @@
 
   .nav-links {
     margin: 3.6rem 0;
+    text-align: center;
+
+    @media (max-width: 768px) {
+      display: grid;
+      gap: 0.5rem;
+    }
   }
 
   .footer-inner::before {
@@ -75,6 +81,12 @@
   .footer-notes {
     padding: 0;
     margin-top: 0;
+    text-align: center;
+
+    @media (max-width: 768px) {
+      display: grid;
+      gap: 0.1rem;
+    }
   }
 
   .footer-notes > li {

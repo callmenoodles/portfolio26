@@ -35,7 +35,13 @@
   }
 
   .container {
-    width: 60%;
+    width: 1006px;
+    max-width: 1006px;
+
+    @media (max-width: 1024px) {
+      width: 85%;
+      max-width: 85%;
+    }
   }
 
   .post-date {

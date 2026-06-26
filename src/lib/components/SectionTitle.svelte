@@ -11,6 +11,10 @@
     display: flex;
     justify-content: center;
     padding-top: 5rem;
+
+    @media (max-width: 640px) {
+      padding-top: 2rem;
+    }
   }
 
   .section-title {

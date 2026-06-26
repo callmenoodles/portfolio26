@@ -5,6 +5,7 @@
       "name": "portfolio26",
       "dependencies": {
         "@iconify-svelte/ion": "^1.0.3",
+        "@iconify-svelte/quill": "^1.0.2",
         "@iconify-svelte/tabler": "^1.0.14",
         "typed.js": "^3.0.0",
       },
@@ -107,6 +108,8 @@
     "@humanwhocodes/retry": ["@humanwhocodes/retry@0.4.3", "", {}, "sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ=="],
 
     "@iconify-svelte/ion": ["@iconify-svelte/ion@1.0.3", "", { "dependencies": { "@iconify/css-svelte": "^1.0.0" } }, "sha512-GD+0Awgi0gL+THr27tNwPLczZt570AtgQUm+uvbTijRKz1sP8Z9N/V408ulDuUD5qe8ibXwfxp9oDlynQFkZVQ=="],
+
+    "@iconify-svelte/quill": ["@iconify-svelte/quill@1.0.2", "", { "dependencies": { "@iconify/css-svelte": "^1.0.0" } }, "sha512-7AE6pr/fFcOSKzocVp/jRpykPJpHNqq6Em7jGb0ykDsxzvzgT2pwq80eDEAZOtYBBkiw2K17jtzCPrvmYvLxbg=="],
 
     "@iconify-svelte/tabler": ["@iconify-svelte/tabler@1.0.14", "", { "dependencies": { "@iconify/css-svelte": "^1.0.0" } }, "sha512-VgAVg9PayNnxIGPWQ+LC2FFxcvTjuhJGSvZsvCU/n2/l9/8dwJ8nwCNR64x9aB3wd7WoK4sYJsBufiHkI5T+/Q=="],
 

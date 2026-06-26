@@ -38,6 +38,7 @@
   },
   "dependencies": {
     "@iconify-svelte/ion": "^1.0.3",
+    "@iconify-svelte/quill": "^1.0.2",
     "@iconify-svelte/tabler": "^1.0.14",
     "typed.js": "^3.0.0"
   }

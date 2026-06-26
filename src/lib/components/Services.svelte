@@ -40,16 +40,15 @@
     display: flex;
     justify-content: center;
     padding-bottom: var(--section-gap);
+    width: 90%;
   }
 
   .services-inner {
     position: relative;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    width: 80%;
+    align-items: center;
     gap: 2.5rem;
-    max-width: 896px;
   }
 
   .services-inner::before {
@@ -65,21 +64,37 @@
   }
 
   .services-cards {
-    display: flex;
-    flex-direction: row;
-    gap: 2rem;
+    display: grid;
+    grid-gap: 2rem;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    @media (max-width: 1024px) {
+      grid-template-columns: 1fr;
+      grid-gap: 1.5rem;
+    }
   }
 
   .services-card {
     border: 1px solid #202020;
     border-radius: 8px;
     padding: 1.5rem;
-    height: 20rem;
+    min-width: 15rem;
+    max-width: 15rem;
+    min-height: 20rem;
     background-color: rgba(0, 0, 0, 0.2);
+
+    @media (max-width: 1024px) {
+      max-width: 576px;
+      min-height: 3rem;
+    }
   }
 
   .services-card:nth-child(2) {
     transform: scale(1.1);
+
+    @media (max-width: 1024px) {
+      transform: none;
+    }
   }
 
   .services-card-title {
