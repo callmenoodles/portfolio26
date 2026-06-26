@@ -99,6 +99,10 @@
     background: none;
     border: none;
     z-index: 20;
+
+    @media (min-width: 768px) {
+      display: none;
+    }
   }
 
   .container {
