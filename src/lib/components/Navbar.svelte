@@ -4,17 +4,18 @@
   import { m } from '$lib/paraglide/messages.js';
   import { smoothScrollTo } from '$lib/helpers';
   import HamburgerIcon from '@iconify-svelte/quill/hamburger';
+  import EscapeIcon from '@iconify-svelte/quill/escape';
 
   let hamburgerMenu: HTMLElement;
   let isHamburgerOpened: boolean = $state(false);
 
   function toggleHamburgerMenu() {
+    isHamburgerOpened = !isHamburgerOpened;
+
     if (isHamburgerOpened) {
-      isHamburgerOpened = false;
       hamburgerMenu.style.opacity = '100';
       document.documentElement.style.overflow = 'hidden';
     } else {
-      isHamburgerOpened = true;
       hamburgerMenu.style.opacity = '0';
       document.body.style.overflow = 'auto';
       document.documentElement.style.overflow = 'auto';
@@ -34,7 +35,11 @@
     </div>
 
     <button class="hamburger" onclick={toggleHamburgerMenu}>
-      <HamburgerIcon color="var(--text-color)" height="2.5em" />
+      {#if isHamburgerOpened}
+        <EscapeIcon color="var(--text-color)" height="2.5em" />
+      {:else}
+        <HamburgerIcon color="var(--text-color)" height="2.5em" />
+      {/if}
     </button>
 
     <div class="m-nav" id="hamburger-menu" bind:this={hamburgerMenu}>
