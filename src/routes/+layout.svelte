@@ -11,8 +11,29 @@
 
 <svelte:head>
   <link rel="icon" href={favicon} />
-  <title>Udon Software</title>
-  <meta name="description" content="Noodles Services" />
+  <title>Noodles - Developer Portfolio</title>
+  <meta
+    name="description"
+    content="I go by Noodles and this is my portfolio website as a freelance software engineer."
+  />
+  <meta
+    name="keywords"
+    content="Noodles Services, Software Engineer, Web Developer, Web Design, callmenoodles, Freelance Developer, Portfolio, Developer Portfolio"
+  />
+  <meta name="author" content="Noodles" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="creator" content="Noodles Services" />
+  <meta name="publisher" content="Noodles Services" />
+
+  <meta property="og:title" content="Noodles' Developer Portfolio" />
+  <meta property="og:image" content="https://noodles.services/banner.jpg" />
+  <meta property="og:url" content="https://www.noodles.services/" />
+  <meta property="og:type" content="website" />
+  <meta
+    property="og:description"
+    content="I go by Noodles and this is my portfolio website as a freelance software engineer."
+  />
+  <meta property="og:locale" content="en_US" />
 </svelte:head>
 
 {@render children()}
