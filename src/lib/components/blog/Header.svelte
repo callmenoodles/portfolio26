@@ -23,6 +23,10 @@
     display: flex;
     justify-content: center;
     margin-bottom: 4rem;
+
+    @media (max-width: 640px) {
+      margin-bottom: 1rem;
+    }
   }
 
   h2 {

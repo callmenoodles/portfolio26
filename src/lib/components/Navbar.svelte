@@ -88,6 +88,10 @@
     background-color: #000000;
     opacity: 0;
     transition: opacity var(--transition-duration) ease;
+
+    @media (min-width: 768px) {
+      pointer-events: none;
+    }
   }
 
   .m-nav a,

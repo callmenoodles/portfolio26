@@ -49,7 +49,7 @@
     margin: 0;
     position: absolute;
     top: -10px;
-    left: 26px;
+    left: 19px;
     background-color: var(--bg-color);
   }
 

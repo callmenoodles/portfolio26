@@ -48,4 +48,8 @@
     color: var(--primary-color);
     margin: 0.5em 0;
   }
+
+  p {
+    font-family: 'Merriweather Sans';
+  }
 </style>
