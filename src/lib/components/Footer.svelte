@@ -77,7 +77,7 @@
     left: 50%;
     transform: translate(-50%, -50%);
     width: 50rem;
-    height: 10rem;
+    height: 100%;
     background: radial-gradient(circle at center, rgba(150, 150, 150, 0.1), transparent 70%);
     z-index: -1;
   }
@@ -95,7 +95,7 @@
 
   .footer-notes > li {
     display: inline-block;
-    font-size: 1.1em;
+    font-size: 1em;
     margin: 0 0.5rem 0.2rem 0.5rem;
   }
 
