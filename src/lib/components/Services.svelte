@@ -1,8 +1,11 @@
 <script lang="ts">
+  import type { Snippet } from "svelte";
   import SectionTitle from './SectionTitle.svelte';
   import Badge from '#lib/components/Badge.svelte';
   import logo from '#lib/assets/logo.png';
+  import ExternalLinkIcon from '@iconify-svelte/tabler/external-link';
   import { m } from '#lib/paraglide/messages.js';
+  import { ParaglideMessage } from '@inlang/paraglide-js-svelte';
 </script>
 
 <section class="container" id="services">
@@ -13,7 +16,11 @@
         <img class="logo" src={logo} alt="Noodles Services Logo" />
         <h3 class="service-card-title">{m.software_dev()}</h3>
         <p class="service-card-text">
-          {m.software_content()}
+          <ParaglideMessage message={m.software_content}>
+            {#snippet b({ children }: { children?: Snippet })}
+              <b class="service-card-text-highlight">{@render children?.()}</b>
+            {/snippet}
+          </ParaglideMessage>
         </p>
         <div class="service-badges">
           <Badge text="SvelteKit" />
@@ -36,9 +43,18 @@
         <p class="service-card-text">{m.consultancy_content()}</p>
       </div>
       <div class="service-card service-card-education" style="grid-area: e;">
-        <h3 class="service-card-title">{m.localization()}</h3>
+        <div class="service-card-education-top">
+          <h3 class="service-card-title">{m.localization()}</h3>
+          <div class="service-card-education-icon">
+            <ExternalLinkIcon height="1.3em" />
+          </div>
+        </div>
         <p class="service-card-text">
-          {m.localization_content()}
+          <ParaglideMessage message={m.localization_content}>
+            {#snippet b({ children }: { children?: Snippet })}
+              <b class="font-semibold text-emerald-600">{@render children?.()}</b>
+            {/snippet}
+          </ParaglideMessage>
         </p>
       </div>
     </div>
@@ -123,10 +139,31 @@
     flex-grow: 1;
   }
 
+  .service-card-text-highlight {
+    color: #ccc;
+  }
+
   .service-badges {
     display: flex;
     flex-direction: row;
     gap: 8px;
     flex-wrap: wrap;
+  }
+
+  .service-card-education-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .service-card-education-icon {
+    position: relative;
+    top: 2px;
+    color: #10b981;
+  }
+
+  .service-card-education:hover {
+    border: 1px dashed #10b981;
+    transition-duration: var(--transition-duration);
   }
 </style>
