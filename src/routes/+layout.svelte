@@ -11,7 +11,6 @@
 
 <svelte:head>
   <link rel="icon" href={favicon} />
-  <title>Noodles - Developer Portfolio</title>
   <meta
     name="description"
     content="Welcome to my portfolio! I am a software engineer who builds and designs custom applications tailored to your specific needs."

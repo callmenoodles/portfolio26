@@ -12,3 +12,5 @@ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur sunt quia v
 ## Example blog section
 
 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur sunt quia vitae tempore unde ullam atque doloremque natus illo voluptates molestias dolorum aliquam expedita cumque, porro officia quasi minus laborum!
+
+![](./image.png)

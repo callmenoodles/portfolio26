@@ -16,6 +16,9 @@
   }
 </script>
 
+<svelte:head>
+  <title>Noodles - Developer Portfolio</title>
+</svelte:head>
 <svelte:window on:scroll={hideScrollIndicator} bind:scrollY />
 
 <div class="page main-page">
