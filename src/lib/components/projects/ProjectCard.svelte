@@ -18,7 +18,7 @@
   .project-card {
     border: 1px solid #151515;
     border-radius: 8px;
-    padding: 1.2rem;
+    padding: 1.4rem 1.2rem 1.2rem 1.2rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -44,6 +44,7 @@
   .project-description {
     color: var(--dim-text-color);
     font-size: 1.1em;
+    flex-grow: 1;
     text-align: center;
   }
 

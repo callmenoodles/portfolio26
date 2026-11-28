@@ -1,5 +1,6 @@
 <script lang="ts">
   import SectionTitle from './SectionTitle.svelte';
+  import Badge from '#lib/components/Badge.svelte';
   import logo from '#lib/assets/logo.png';
   import { m } from '#lib/paraglide/messages.js';
 </script>
@@ -10,8 +11,25 @@
     <div class="bio-cards">
       <div class="bio-card bio-card-description" style="grid-area: a;">
         <img class="logo" src={logo} alt="Noodles Services Logo" />
-        <h3 class="bio-card-title">{m.software()}</h3>
-        <p class="bio-card-text">{m.software_content()}</p>
+        <h3 class="bio-card-title">{m.software_dev()}</h3>
+        <p class="bio-card-text">
+          {m.software_content()}
+        </p>
+        <div class="bio-badges">
+          <Badge text="SvelteKit" />
+          <Badge text="React" />
+          <Badge text="Next.js" />
+          <Badge text="TypeScript" />
+          <Badge text="Python" />
+          <Badge text="Flutter" />
+          <Badge text="Git" />
+          <Badge text="Unity" />
+          <Badge text="Godot" />
+          <Badge text="SQL" />
+          <Badge text="Go" />
+          <Badge text="Linux" />
+          <Badge text="Rust" />
+        </div>
       </div>
       <div class="bio-card bio-card-blog" style="grid-area: b;">
         <h3 class="bio-card-title">{m.consultancy()}</h3>
@@ -19,13 +37,19 @@
       </div>
       <div class="bio-card bio-card-education" style="grid-area: e;">
         <h3 class="bio-card-title">{m.localization()}</h3>
-        <p class="bio-card-text">{m.localization_content()}</p>
+        <p class="bio-card-text">
+          {m.localization_content()}
+        </p>
       </div>
     </div>
   </div>
 </section>
 
 <style>
+  b {
+    color: green;
+  }
+
   .container {
     display: flex;
     justify-content: center;
@@ -79,6 +103,8 @@
     border: 1px solid #161616;
     border-radius: 8px;
     padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
   }
 
   .logo {
@@ -94,5 +120,13 @@
   .bio-card-text {
     color: var(--dim-text-color);
     font-size: 1.1em;
+    flex-grow: 1;
+  }
+
+  .bio-badges {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: wrap;
   }
 </style>
