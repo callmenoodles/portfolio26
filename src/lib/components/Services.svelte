@@ -39,11 +39,13 @@
           <Badge text="Rust" />
         </div>
       </div>
-      <AOS animate='slide-left' once={false} duration={300}><div class="service-card service-card-consult" style="grid-area: b;">
-        <h3 class="service-card-title">{m.consultancy()}</h3>
-        <p class="service-card-text">{m.consultancy_content()}</p>
-      </div></AOS>
-      <AOS animate="slide-left" once={false} duration={300} distance='36px'>
+      <AOS animate="slide-left" once={false} duration={300}>
+        <div class="service-card service-card-consult" style="grid-area: b;">
+          <h3 class="service-card-title">{m.consultancy()}</h3>
+          <p class="service-card-text">{m.consultancy_content()}</p>
+        </div>
+      </AOS>
+      <AOS animate="slide-left" once={false} duration={300} distance="36px">
         <a class="service-card-link" href="https://translation.noodles.services">
           <div class="service-card service-card-localization" style="grid-area: e;">
             <div class="service-card-localization-top">
@@ -104,14 +106,12 @@
     grid-template-columns: 36rem 21rem;
 
     @media (max-width: 1024px) {
-      grid-template-areas: 'a' 'b' 'e';
-      grid-template-columns: 36rem;
-      grid-template-rows: 4fr 2fr 2fr;
+      display: flex;
+      flex-direction: column;
+      width: 36rem;
     }
 
     @media (max-width: 640px) {
-      display: flex;
-      flex-direction: column;
       width: 90%;
     }
   }
