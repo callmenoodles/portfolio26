@@ -1,5 +1,5 @@
 <script lang="ts">
-  import type { Snippet } from "svelte";
+  import type { Snippet } from 'svelte';
   import SectionTitle from './SectionTitle.svelte';
   import Badge from '#lib/components/Badge.svelte';
   import logo from '#lib/assets/logo.png';
@@ -42,21 +42,23 @@
         <h3 class="service-card-title">{m.consultancy()}</h3>
         <p class="service-card-text">{m.consultancy_content()}</p>
       </div>
-      <div class="service-card service-card-education" style="grid-area: e;">
-        <div class="service-card-education-top">
-          <h3 class="service-card-title">{m.localization()}</h3>
-          <div class="service-card-education-icon">
-            <ExternalLinkIcon height="1.3em" />
+      <a class="service-card-link" href="https://translation.noodles.services">
+        <div class="service-card service-card-education" style="grid-area: e;">
+          <div class="service-card-education-top">
+            <h3 class="service-card-title">{m.localization()}</h3>
+            <div class="service-card-education-icon">
+              <ExternalLinkIcon height="1.3em" />
+            </div>
           </div>
+          <p class="service-card-text">
+            <ParaglideMessage message={m.localization_content}>
+              {#snippet b({ children }: { children?: Snippet })}
+                <b class="service-card-text-highlight">{@render children?.()}</b>
+              {/snippet}
+            </ParaglideMessage>
+          </p>
         </div>
-        <p class="service-card-text">
-          <ParaglideMessage message={m.localization_content}>
-            {#snippet b({ children }: { children?: Snippet })}
-              <b class="font-semibold text-emerald-600">{@render children?.()}</b>
-            {/snippet}
-          </ParaglideMessage>
-        </p>
-      </div>
+      </a>
     </div>
   </div>
 </section>
@@ -117,10 +119,15 @@
 
   .service-card {
     border: 1px solid #161616;
+    color: var(--text-color);
     border-radius: 8px;
     padding: 1.5rem;
     display: flex;
     flex-direction: column;
+  }
+
+  .service-card-link {
+    text-decoration: none;
   }
 
   .logo {
