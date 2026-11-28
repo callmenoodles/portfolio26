@@ -47,8 +47,10 @@
         onclick={() => {
           toggleHamburgerMenu();
           smoothScrollTo('#biography');
-        }}>{m.biography()}</button
+        }}
       >
+        {m.biography()}
+      </button>
       <!-- <button
         onclick={() => {
           toggleHamburgerMenu();
@@ -60,19 +62,20 @@
           toggleHamburgerMenu();
           smoothScrollTo('#projects');
         }}
-      >{m.projects()}</button>
+      >
+        {m.projects()}
+      </button>
 
-      <a
-        href={resolve('blog')}
-        onclick={toggleHamburgerMenu}
-      >{m.blog()}</a>
+      <a href={resolve('blog')} onclick={toggleHamburgerMenu}>{m.blog()}</a>
 
       <button
         onclick={() => {
           toggleHamburgerMenu();
           smoothScrollTo('#footer');
-        }}>{m.contact()}</button
+        }}
       >
+        {m.contact()}
+      </button>
     </div>
   </div>
 </nav>

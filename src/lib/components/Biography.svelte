@@ -61,7 +61,7 @@
       'a b'
       'a e';
     grid-template-columns: 36rem 21rem;
-    
+
     @media (max-width: 1024px) {
       grid-template-areas: 'a' 'b' 'e';
       grid-template-columns: 36rem;

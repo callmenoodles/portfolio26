@@ -10,19 +10,24 @@
       <div class="services-card">
         <h3 class="services-card-title">Localization</h3>
         <p class="services-card-text">
-          I've spent over half my life building and designing games and software, the last 5 years of it professionally. This experience gave me a range of skills across game, mobile app, and web development, all with maintainable and scalable code in mind. What I love about software is that it solves real world problems. Not just my own, but yours too.
+          I've spent over half my life building and designing games and software, the last 5 years
+          of it professionally. This experience gave me a range of skills across game, mobile app,
+          and web development, all with maintainable and scalable code in mind. What I love about
+          software is that it solves real world problems. Not just my own, but yours too.
         </p>
       </div>
       <div class="services-card">
         <h3 class="services-card-title">Software</h3>
         <p class="services-card-text">
-          I have 5+ years of experience developing web applications both as a hobby and professionaly.
+          I have 5+ years of experience developing web applications both as a hobby and
+          professionaly.
         </p>
       </div>
       <div class="services-card">
         <h3 class="services-card-title">Consultancy</h3>
         <p class="services-card-text">
-          I have worked with several clients in various industries to help them resolve software related issues.
+          I have worked with several clients in various industries to help them resolve software
+          related issues.
         </p>
       </div>
     </div>

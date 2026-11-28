@@ -42,9 +42,9 @@ The `Pathname` and `Asset` types have also been renamed to `Path` and `AssetPath
 
 #### Files to review
 
-- [ ] `static/src/lib/components/Navbar.svelte`
-- [ ] `static/src/lib/components/blog/Header.svelte`
-- [ ] `static/src/routes/+layout.svelte`
+- [ ] `src/lib/components/Navbar.svelte`
+- [ ] `src/lib/components/blog/Header.svelte`
+- [ ] `src/routes/+layout.svelte`
 
 ### Remove `rewriteRelativeImportExtensions` from tsconfig.json
 

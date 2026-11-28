@@ -20,11 +20,13 @@
         />
       {/each}
     </div>
-    <a href="https://github.com/callmenoodles" class="btn-projects-more"
-      ><span class="btn-projects-more-text">{m.view_github()}</span><span
-        class="btn-projects-more-icon"><ExternalLinkIcon height="1em" /></span
-      ></a
-    >
+    <a href="https://github.com/callmenoodles" class="btn-projects-more">
+      <span class="btn-projects-more-text">{m.view_github()}</span><span
+        class="btn-projects-more-icon"
+      >
+        <ExternalLinkIcon height="1em" />
+      </span>
+    </a>
   </div>
 </section>
 
