@@ -6,13 +6,14 @@
   import ExternalLinkIcon from '@iconify-svelte/tabler/external-link';
   import { m } from '#lib/paraglide/messages.js';
   import { ParaglideMessage } from '@inlang/paraglide-js-svelte';
+  import { AOS } from 'svelte-animate-on-scroll';
 </script>
 
 <section class="container" id="services">
   <div class="services-inner">
     <SectionTitle title={m.services()} />
     <div class="service-cards">
-      <div class="service-card service-card-description" style="grid-area: a;">
+      <div class="service-card service-card-software" style="grid-area: a;">
         <img class="logo" src={logo} alt="Noodles Services Logo" />
         <h3 class="service-card-title">{m.software_dev()}</h3>
         <p class="service-card-text">
@@ -38,36 +39,34 @@
           <Badge text="Rust" />
         </div>
       </div>
-      <div class="service-card service-card-blog" style="grid-area: b;">
+      <AOS animate='slide-left' once={false} duration={300}><div class="service-card service-card-consult" style="grid-area: b;">
         <h3 class="service-card-title">{m.consultancy()}</h3>
         <p class="service-card-text">{m.consultancy_content()}</p>
-      </div>
-      <a class="service-card-link" href="https://translation.noodles.services">
-        <div class="service-card service-card-education" style="grid-area: e;">
-          <div class="service-card-education-top">
-            <h3 class="service-card-title">{m.localization()}</h3>
-            <div class="service-card-education-icon">
-              <ExternalLinkIcon height="1.3em" />
+      </div></AOS>
+      <AOS animate="slide-left" once={false} duration={300} distance='36px'>
+        <a class="service-card-link" href="https://translation.noodles.services">
+          <div class="service-card service-card-localization" style="grid-area: e;">
+            <div class="service-card-localization-top">
+              <h3 class="service-card-title">{m.localization()}</h3>
+              <div class="service-card-localization-icon">
+                <ExternalLinkIcon height="1.3em" />
+              </div>
             </div>
+            <p class="service-card-text">
+              <ParaglideMessage message={m.localization_content}>
+                {#snippet b({ children }: { children?: Snippet })}
+                  <b class="service-card-text-highlight">{@render children?.()}</b>
+                {/snippet}
+              </ParaglideMessage>
+            </p>
           </div>
-          <p class="service-card-text">
-            <ParaglideMessage message={m.localization_content}>
-              {#snippet b({ children }: { children?: Snippet })}
-                <b class="service-card-text-highlight">{@render children?.()}</b>
-              {/snippet}
-            </ParaglideMessage>
-          </p>
-        </div>
-      </a>
+        </a>
+      </AOS>
     </div>
   </div>
 </section>
 
 <style>
-  b {
-    color: green;
-  }
-
   .container {
     display: flex;
     justify-content: center;
@@ -157,19 +156,19 @@
     flex-wrap: wrap;
   }
 
-  .service-card-education-top {
+  .service-card-localization-top {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
   }
 
-  .service-card-education-icon {
+  .service-card-localization-icon {
     position: relative;
     top: 2px;
-    color: #10b981;
+    color: var(--dim-text-color);
   }
 
-  .service-card-education:hover {
+  .service-card-localization:hover {
     border: 1px dashed #10b981;
     transition-duration: var(--transition-duration);
   }

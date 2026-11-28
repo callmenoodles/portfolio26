@@ -1,8 +1,9 @@
 <script lang="ts">
+  import { AOS } from 'svelte-animate-on-scroll';
   let { text } = $props();
 </script>
 
-<div class="badge">{text}</div>
+<AOS animate="zoom-in" once={false}><div class="badge">{text}</div></AOS>
 
 <style>
   .badge {

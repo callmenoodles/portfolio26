@@ -1,14 +1,17 @@
 <script lang="ts">
   let { title, description, url, tag } = $props();
+  import { AOS } from 'svelte-animate-on-scroll';
 </script>
 
-<a class="project-card-anchor" href={url}>
-  <div class="project-card">
-    <h3 class="project-title">{title}</h3>
-    <p class="project-description">{description}</p>
-    <p class="project-tag">{tag}</p>
-  </div>
-</a>
+<AOS animate="zoom-in" once={false} duration={300}>
+  <a class="project-card-anchor" href={url}>
+    <div class="project-card">
+      <h3 class="project-title">{title}</h3>
+      <p class="project-description">{description}</p>
+      <p class="project-tag">{tag}</p>
+    </div>
+  </a>
+</AOS>
 
 <style>
   .project-card-anchor {
