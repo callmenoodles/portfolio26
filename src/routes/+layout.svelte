@@ -1,9 +1,9 @@
 <script lang="ts">
-  import type { Pathname } from '$app/types';
+  import type { Path } from '$app/types';
   import { resolve } from '$app/paths';
   import { page } from '$app/state';
-  import { locales, localizeHref } from '$lib/paraglide/runtime';
-  import favicon from '$lib/assets/favicon.ico';
+  import { locales, localizeHref } from '#lib/paraglide/runtime.js';
+  import favicon from '#lib/assets/favicon.ico';
   import '../app.css';
 
   let { children } = $props();
@@ -14,7 +14,7 @@
   <title>Noodles - Developer Portfolio</title>
   <meta
     name="description"
-    content="I go by Noodles and this is my portfolio website as a freelance software engineer."
+    content="Welcome to my portfolio! I am a software engineer who builds and designs custom applications tailored to your specific needs."
   />
   <meta
     name="keywords"
@@ -31,7 +31,7 @@
   <meta property="og:type" content="website" />
   <meta
     property="og:description"
-    content="I go by Noodles and this is my portfolio website as a freelance software engineer."
+    content="Welcome to my portfolio! I am a software engineer who builds and designs custom applications tailored to your specific needs."
   />
   <meta property="og:locale" content="en_US" />
 </svelte:head>
@@ -40,6 +40,8 @@
 
 <div style="display:none">
   {#each locales as locale (locale)}
-    <a href={resolve(localizeHref(page.url.pathname, { locale }) as Pathname)}>{locale}</a>
+    <a
+      href={resolve(localizeHref(page.url.pathname, { locale }) as Path)}
+    >{locale}</a>
   {/each}
 </div>

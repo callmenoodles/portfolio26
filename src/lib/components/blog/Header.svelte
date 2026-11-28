@@ -1,6 +1,6 @@
 <script lang="ts">
   import { resolve } from '$app/paths';
-  import logo from '$lib/assets/logo.png';
+  import logo from '#lib/assets/logo.png';
 
   let { url, text } = $props();
 </script>

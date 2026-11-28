@@ -23,7 +23,7 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    width: 15rem;
+    width: 16rem;
     height: 10rem;
     transition: border-image var(--transition-duration) ease;
     background-color: var(--bg-color-card);

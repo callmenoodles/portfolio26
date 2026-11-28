@@ -1,6 +1,6 @@
 <script lang="ts">
-  import BlogPostPreview from '$lib/components/blog/BlogPostPreview.svelte';
-  import Header from '$lib/components/blog/Header.svelte';
+  import BlogPostPreview from '#lib/components/blog/BlogPostPreview.svelte';
+  import Header from '#lib/components/blog/Header.svelte';
 
   let { data } = $props();
   let mouseX = $state(0);

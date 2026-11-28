@@ -1,9 +1,10 @@
 <script lang="ts">
   import LogoLinkedIn from '@iconify-svelte/ion/logo-linkedin';
   import LogoGitHub from '@iconify-svelte/ion/logo-github';
-  import { m } from '$lib/paraglide/messages';
+  import { m } from '#lib/paraglide/messages.js';
   import Typed from 'typed.js';
   import { onDestroy, onMount } from 'svelte';
+  import details from '#lib/data/details.json';
 
   let titleElement: HTMLElement;
   let typed: Typed | null = null;
@@ -44,7 +45,10 @@
     </h1>
     <!-- svelte-ignore a11y_missing_content -->
     <h1 class="hero-title" bind:this={titleElement} style="display: none"></h1>
-    <p class="hero-description">{m.description()}</p>
+    <!-- TODO: Use Paraglide parameter and markup for email: https://paraglidejs.com/markup -->
+    <p class="hero-description">
+      {m.description()} <a href={`mailto:${details.email}`} class="highlight">{details.email}</a>.
+    </p>
     <div class="hero-links">
       <a href="https://linkedin.com" aria-label="LinkedIn" rel="noreferrer">
         <LogoLinkedIn height="1.8em" />
@@ -120,6 +124,17 @@
     color: var(--dim-text-color);
     font-size: 1.1em;
     margin-top: 0;
+  }
+
+  .highlight {
+    text-decoration: underline;
+    transition: color var(--transition-duration) ease;
+    cursor: pointer;
+    color: var(--dim-text-color);
+  }
+
+  .highlight:hover {
+    color: var(--primary-color);
   }
 
   .hero-links {

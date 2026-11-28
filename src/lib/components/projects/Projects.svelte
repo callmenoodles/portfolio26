@@ -1,7 +1,7 @@
 <script lang="ts">
-  import SectionTitle from '$lib/components/SectionTitle.svelte';
-  import ProjectCard from '$lib/components/projects/ProjectCard.svelte';
-  import { m } from '$lib/paraglide/messages';
+  import SectionTitle from '#lib/components/SectionTitle.svelte';
+  import ProjectCard from '#lib/components/projects/ProjectCard.svelte';
+  import { m } from '#lib/paraglide/messages.js';
   import ExternalLinkIcon from '@iconify-svelte/tabler/external-link';
 
   let { projects } = $props();

@@ -6,7 +6,7 @@
 
 <div class="post-preview-container">
   <p class="post-preview-date">{date}</p>
-  <a href={resolve(`/blog/${slug}`)}>
+  <a href={resolve(`blog/${slug}`)}>
     <div class="post-preview">
       <h1 class="post-preview-title">{title}</h1>
       <p class="post-preview-description">{description}</p>

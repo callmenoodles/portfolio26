@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { m } from '$lib/paraglide/messages';
+  import { m } from '#lib/paraglide/messages.js';
   import { resolve } from '$app/paths';
-  import { smoothScrollTo } from '$lib/helpers';
+  import { smoothScrollTo } from '#lib/helpers';
 
   let { details } = $props();
 </script>
@@ -11,12 +11,12 @@
     <a href={`mailto:${details.email}`} class="btn-footer-cta">{m.cta()}</a>
     <div class="nav-links">
       <button onclick={() => smoothScrollTo('#biography')}>{m.biography()}</button>
-      <button onclick={() => smoothScrollTo('#services')}>{m.services()}</button>
+      <!-- <button onclick={() => smoothScrollTo('#services')}>{m.services()}</button> -->
+      <a href={resolve('blog')}>{m.blog()}</a>
       <button onclick={() => smoothScrollTo('#projects')}>{m.projects()}</button>
-      <a href={resolve('/blog')}>{m.blog()}</a>
     </div>
     <ul class="footer-notes">
-      <li>{details.company}</li>
+      <!-- <li>{details.company}</li> -->
       <li><span>{m.coc()}:</span> {details.coc}</li>
       <li><span>{m.vat()}:</span> {details.vat}</li>
       <li><span>{m.email()}:</span> {details.email}</li>

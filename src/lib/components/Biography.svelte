@@ -1,33 +1,25 @@
 <script lang="ts">
   import SectionTitle from './SectionTitle.svelte';
-  import logo from '$lib/assets/logo.png';
-  import { m } from '$lib/paraglide/messages';
+  import logo from '#lib/assets/logo.png';
+  import { m } from '#lib/paraglide/messages.js';
 </script>
 
 <section class="container" id="biography">
   <div class="biography-inner">
-    <SectionTitle title={m.biography()} />
+    <SectionTitle title={m.services()} />
     <div class="bio-cards">
       <div class="bio-card bio-card-description" style="grid-area: a;">
         <img class="logo" src={logo} alt="Noodles Services Logo" />
-        <h3 class="bio-card-title">{m.about_me()}</h3>
-        <p class="bio-card-text">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, commodi ipsum? Illum,
-          tenetur facilis atque ex accusamus eaque accusantium illo eius eveniet deleniti quo quae
-          modi doloremque reprehenderit harum delectus?
-          <br /><br />
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, commodi ipsum? Illum, tenetur
-          facilis atque ex accusamus eaque accusantium illo eius eveniet deleniti quo quae modi doloremque
-          reprehenderit harum delectus?
-        </p>
+        <h3 class="bio-card-title">{m.software()}</h3>
+        <p class="bio-card-text">{m.software_content()}</p>
       </div>
       <div class="bio-card bio-card-blog" style="grid-area: b;">
-        <h3 class="bio-card-title">{m.blog()}</h3>
-        <p class="bio-card-text">This is a blog title</p>
+        <h3 class="bio-card-title">{m.consultancy()}</h3>
+        <p class="bio-card-text">{m.consultancy_content()}</p>
       </div>
       <div class="bio-card bio-card-education" style="grid-area: e;">
-        <h3 class="bio-card-title">{m.education()}</h3>
-        <p class="bio-card-text">This is my education</p>
+        <h3 class="bio-card-title">{m.localization()}</h3>
+        <p class="bio-card-text">{m.localization_content()}</p>
       </div>
     </div>
   </div>
@@ -68,9 +60,8 @@
     grid-template-areas:
       'a b'
       'a e';
-    grid-template-columns: 36rem 18rem;
-    grid-template-rows: 1fr 2fr;
-
+    grid-template-columns: 36rem 21rem;
+    
     @media (max-width: 1024px) {
       grid-template-areas: 'a' 'b' 'e';
       grid-template-columns: 36rem;
@@ -85,7 +76,7 @@
   }
 
   .bio-card {
-    border: 1px solid #101010;
+    border: 1px solid #161616;
     border-radius: 8px;
     padding: 1.5rem;
   }

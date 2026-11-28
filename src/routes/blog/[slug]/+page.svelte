@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Header from '$lib/components/blog/Header.svelte';
+  import Header from '#lib/components/blog/Header.svelte';
 
   let { data } = $props();
   let Content = $derived(data.component);
@@ -47,9 +47,5 @@
   .post-date {
     color: var(--primary-color);
     margin: 0.5em 0;
-  }
-
-  p {
-    font-family: 'Merriweather Sans';
   }
 </style>

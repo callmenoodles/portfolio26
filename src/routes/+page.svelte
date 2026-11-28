@@ -1,12 +1,12 @@
 <script lang="ts">
-  import Biography from '$lib/components/Biography.svelte';
-  import Footer from '$lib/components/Footer.svelte';
-  import Hero from '$lib/components/Hero.svelte';
-  import Navbar from '$lib/components/Navbar.svelte';
-  import Projects from '$lib/components/projects/Projects.svelte';
-  import Services from '$lib/components/Services.svelte';
+  import Biography from '#lib/components/Biography.svelte';
+  import Footer from '#lib/components/Footer.svelte';
+  import Hero from '#lib/components/Hero.svelte';
+  import Navbar from '#lib/components/Navbar.svelte';
+  import Projects from '#lib/components/projects/Projects.svelte';
+  import Services from '#lib/components/Services.svelte';
   import ChevronIcon from '@iconify-svelte/ion/chevron-down';
-  import { smoothScrollTo } from '$lib/helpers';
+  import { smoothScrollTo } from '#lib/helpers';
 
   let { data } = $props();
   let scrollY = $state(0);
@@ -32,7 +32,7 @@
 </div>
 <div class="page">
   <Biography />
-  <Services />
+  <!-- <Services /> -->
   <Projects projects={data.projects} />
   <Footer details={data.details} />
 </div>

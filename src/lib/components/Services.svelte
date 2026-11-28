@@ -1,6 +1,6 @@
 <script lang="ts">
   import SectionTitle from './SectionTitle.svelte';
-  import { m } from '$lib/paraglide/messages';
+  import { m } from '#lib/paraglide/messages.js';
 </script>
 
 <section class="container" id="services">
@@ -10,25 +10,19 @@
       <div class="services-card">
         <h3 class="services-card-title">Localization</h3>
         <p class="services-card-text">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, commodi ipsum? Illum,
-          tenetur facilis atque ex accusamus eaque accusantium illo eius eveniet deleniti quo quae
-          modi doloremque reprehenderit harum delectus?
+          I've spent over half my life building and designing games and software, the last 5 years of it professionally. This experience gave me a range of skills across game, mobile app, and web development, all with maintainable and scalable code in mind. What I love about software is that it solves real world problems. Not just my own, but yours too.
         </p>
       </div>
       <div class="services-card">
         <h3 class="services-card-title">Software</h3>
         <p class="services-card-text">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, commodi ipsum? Illum,
-          tenetur facilis atque ex accusamus eaque accusantium illo eius eveniet deleniti quo quae
-          modi doloremque reprehenderit harum delectus?
+          I have 5+ years of experience developing web applications both as a hobby and professionaly.
         </p>
       </div>
       <div class="services-card">
         <h3 class="services-card-title">Consultancy</h3>
         <p class="services-card-text">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit, commodi ipsum? Illum,
-          tenetur facilis atque ex accusamus eaque accusantium illo eius eveniet deleniti quo quae
-          modi doloremque reprehenderit harum delectus?
+          I have worked with several clients in various industries to help them resolve software related issues.
         </p>
       </div>
     </div>
