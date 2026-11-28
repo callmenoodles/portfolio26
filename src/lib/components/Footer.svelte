@@ -10,8 +10,7 @@
   <div class="footer-inner">
     <a href={`mailto:${details.email}`} class="btn-footer-cta">{m.cta()}</a>
     <div class="nav-links">
-      <button onclick={() => smoothScrollTo('#biography')}>{m.biography()}</button>
-      <!-- <button onclick={() => smoothScrollTo('#services')}>{m.services()}</button> -->
+      <button onclick={() => smoothScrollTo('services')}>{m.services()}</button>
       <a href={resolve('blog')}>{m.blog()}</a>
       <button onclick={() => smoothScrollTo('#projects')}>{m.projects()}</button>
     </div>

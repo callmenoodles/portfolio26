@@ -1,5 +1,5 @@
 <script lang="ts">
-  import Biography from '#lib/components/Biography.svelte';
+  import Services from '#lib/components/Services.svelte';
   import Footer from '#lib/components/Footer.svelte';
   import Hero from '#lib/components/Hero.svelte';
   import Navbar from '#lib/components/Navbar.svelte';
@@ -22,7 +22,7 @@
   <Navbar />
   <Hero />
   <button
-    onclick={() => smoothScrollTo('#biography')}
+    onclick={() => smoothScrollTo('#services')}
     class="btn-scroll"
     bind:this={scrollIndicator}
   >
@@ -30,8 +30,7 @@
   </button>
 </div>
 <div class="page">
-  <Biography />
-  <!-- <Services /> -->
+  <Services />
   <Projects projects={data.projects} />
   <Footer details={data.details} />
 </div>

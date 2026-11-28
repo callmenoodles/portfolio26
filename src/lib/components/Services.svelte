@@ -1,33 +1,44 @@
 <script lang="ts">
   import SectionTitle from './SectionTitle.svelte';
+  import Badge from '#lib/components/Badge.svelte';
+  import logo from '#lib/assets/logo.png';
   import { m } from '#lib/paraglide/messages.js';
 </script>
 
 <section class="container" id="services">
   <div class="services-inner">
     <SectionTitle title={m.services()} />
-    <div class="services-cards">
-      <div class="services-card">
-        <h3 class="services-card-title">Localization</h3>
-        <p class="services-card-text">
-          I've spent over half my life building and designing games and software, the last 5 years
-          of it professionally. This experience gave me a range of skills across game, mobile app,
-          and web development, all with maintainable and scalable code in mind. What I love about
-          software is that it solves real world problems. Not just my own, but yours too.
+    <div class="service-cards">
+      <div class="service-card service-card-description" style="grid-area: a;">
+        <img class="logo" src={logo} alt="Noodles Services Logo" />
+        <h3 class="service-card-title">{m.software_dev()}</h3>
+        <p class="service-card-text">
+          {m.software_content()}
         </p>
+        <div class="service-badges">
+          <Badge text="SvelteKit" />
+          <Badge text="React" />
+          <Badge text="Next.js" />
+          <Badge text="TypeScript" />
+          <Badge text="Python" />
+          <Badge text="Flutter" />
+          <Badge text="Git" />
+          <Badge text="Unity" />
+          <Badge text="Godot" />
+          <Badge text="SQL" />
+          <Badge text="Go" />
+          <Badge text="Linux" />
+          <Badge text="Rust" />
+        </div>
       </div>
-      <div class="services-card">
-        <h3 class="services-card-title">Software</h3>
-        <p class="services-card-text">
-          I have 5+ years of experience developing web applications both as a hobby and
-          professionaly.
-        </p>
+      <div class="service-card service-card-blog" style="grid-area: b;">
+        <h3 class="service-card-title">{m.consultancy()}</h3>
+        <p class="service-card-text">{m.consultancy_content()}</p>
       </div>
-      <div class="services-card">
-        <h3 class="services-card-title">Consultancy</h3>
-        <p class="services-card-text">
-          I have worked with several clients in various industries to help them resolve software
-          related issues.
+      <div class="service-card service-card-education" style="grid-area: e;">
+        <h3 class="service-card-title">{m.localization()}</h3>
+        <p class="service-card-text">
+          {m.localization_content()}
         </p>
       </div>
     </div>
@@ -35,11 +46,15 @@
 </section>
 
 <style>
+  b {
+    color: green;
+  }
+
   .container {
     display: flex;
     justify-content: center;
     padding-bottom: var(--section-gap);
-    width: 90%;
+    width: 100%;
   }
 
   .services-inner {
@@ -47,62 +62,71 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 2.5rem;
+    gap: 1.5rem;
   }
 
   .services-inner::before {
     content: '';
     position: absolute;
-    top: 60%;
+    top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
-    width: 60rem;
-    height: 60rem;
-    background: radial-gradient(circle at center, rgba(200, 200, 200, 0.11), transparent 70%);
+    transform: translate(-60%, -45%);
+    width: 50rem;
+    height: 50rem;
+    background: radial-gradient(circle at center, rgba(160, 160, 160, 0.15), transparent 70%);
     z-index: -1;
   }
 
-  .services-cards {
+  .service-cards {
+    background-color: rgba(0, 0, 0, 0.2);
     display: grid;
-    grid-gap: 2rem;
-    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    grid-template-areas:
+      'a b'
+      'a e';
+    grid-template-columns: 36rem 21rem;
 
     @media (max-width: 1024px) {
-      grid-template-columns: 1fr;
-      grid-gap: 1.5rem;
+      grid-template-areas: 'a' 'b' 'e';
+      grid-template-columns: 36rem;
+      grid-template-rows: 4fr 2fr 2fr;
+    }
+
+    @media (max-width: 640px) {
+      display: flex;
+      flex-direction: column;
+      width: 90%;
     }
   }
 
-  .services-card {
-    border: 1px solid #202020;
+  .service-card {
+    border: 1px solid #161616;
     border-radius: 8px;
     padding: 1.5rem;
-    min-width: 15rem;
-    max-width: 15rem;
-    min-height: 20rem;
-    background-color: rgba(0, 0, 0, 0.2);
-
-    @media (max-width: 1024px) {
-      max-width: 576px;
-      min-height: 3rem;
-    }
+    display: flex;
+    flex-direction: column;
   }
 
-  .services-card:nth-child(2) {
-    transform: scale(1.1);
-
-    @media (max-width: 1024px) {
-      transform: none;
-    }
+  .logo {
+    max-width: 2.5rem;
+    margin-bottom: 1em;
   }
 
-  .services-card-title {
+  .service-card-title {
     margin: 0;
     font-size: 1.3em;
   }
 
-  .services-card-text {
+  .service-card-text {
     color: var(--dim-text-color);
     font-size: 1.1em;
+    flex-grow: 1;
+  }
+
+  .service-badges {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    flex-wrap: wrap;
   }
 </style>
