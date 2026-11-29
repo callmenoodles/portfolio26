@@ -44,6 +44,15 @@
     }
   }
 
+  .container :global(a) {
+    color: var(--primary-color)
+  }
+
+  .container :global(p):not(.post-date) {
+    color: #ccc;
+    font-size: 1.1em;
+  }
+
   .post-date {
     color: var(--primary-color);
     margin: 0.5em 0;
