@@ -35,9 +35,9 @@
 
     <button class="hamburger" onclick={toggleHamburgerMenu}>
       {#if isHamburgerOpened}
-        <EscapeIcon color="var(--text-color)" height="2.5em" />
+        <EscapeIcon />
       {:else}
-        <HamburgerIcon color="var(--text-color)" height="2.5em" />
+        <HamburgerIcon />
       {/if}
     </button>
 
@@ -50,12 +50,6 @@
       >
         {m.services()}
       </button>
-      <!-- <button
-        onclick={() => {
-          toggleHamburgerMenu();
-          smoothScrollTo('#services');
-        }}>{m.services()}</button
-      > -->
       <button
         onclick={() => {
           toggleHamburgerMenu();
@@ -116,6 +110,15 @@
     }
   }
 
+  .hamburger :global(svg) {
+    color: var(--text-color);
+    width: 2.5em;
+
+    @media (max-width: 480px) {
+      width: 2.3em;
+    }
+  }
+
   .container {
     @media (max-width: 1024px) {
       width: 80%;
@@ -138,5 +141,9 @@
 
   .nav-logo {
     max-width: 2.3rem;
+
+    @media (max-width: 480px) {
+      max-width: 2em;
+    }
   }
 </style>
