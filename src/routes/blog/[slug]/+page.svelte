@@ -45,7 +45,7 @@
   }
 
   .container :global(a) {
-    color: var(--primary-color)
+    color: var(--primary-color);
   }
 
   .container :global(p):not(.post-date) {
