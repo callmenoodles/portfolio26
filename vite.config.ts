@@ -13,7 +13,7 @@ export default defineConfig({
           filename.split(/[/\\]/).includes('node_modules') ? undefined : true
       },
       adapter: adapter({
-        regions: ["lhr1"]
+        regions: ['lhr1']
       }),
       preprocess: [mdsvex({ extensions: ['.svx', '.md'] })],
       extensions: ['.svelte', '.svx', '.md']
