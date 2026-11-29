@@ -45,7 +45,6 @@
     </h1>
     <!-- svelte-ignore a11y_missing_content -->
     <h1 class="hero-title" bind:this={titleElement} style="display: none"></h1>
-    <!-- TODO: Use Paraglide parameter and markup for email: https://paraglidejs.com/markup -->
     <p class="hero-description">
       {m.description()} <a href={`mailto:${details.email}`} class="highlight">{details.email}</a>.
     </p>
@@ -78,6 +77,10 @@
     max-width: 512px;
     overflow: visible;
     position: relative;
+
+    @media (max-width: 640px) {
+      width: 100%;
+    }
   }
 
   .hero-inner::before {
@@ -98,11 +101,15 @@
     font-weight: 600;
     color: var(--dim-text-color);
     margin: 0;
+
+    @media (max-width: 640px) {
+      font-size: 0.9em;
+    }
   }
 
   .hero-title {
     text-transform: uppercase;
-    font-size: 5rem;
+    font-size: 2.5rem;
     margin: 0;
     text-wrap: nowrap;
 
@@ -111,12 +118,12 @@
     position: relative;
     top: 0.2rem;
 
-    @media (max-width: 640px) {
-      font-size: 2.5em;
+    @media (min-width: 640px) {
+      font-size: 3em;
     }
 
-    @media (max-width: 768px) {
-      font-size: 3em;
+    @media (min-width: 768px) {
+      font-size: 5em;
     }
   }
 
@@ -124,6 +131,10 @@
     color: var(--dim-text-color);
     font-size: 1.1em;
     margin-top: 0;
+
+    @media (max-width: 640px) {
+      font-size: 1em;
+    }
   }
 
   .highlight {
